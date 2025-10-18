@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "module": "commonjs",
+        "moduleResolution": "node",
+        "sourceMap": true,
+        "outDir": "../tests-out"
+    },
+    "include": [
+        "tests/**/*.ts",
+        "playwriht.config.ts"
+    ]
+}
